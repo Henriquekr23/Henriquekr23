@@ -76,7 +76,7 @@ def main():
 text{{font-family:{FONT};white-space:pre}}
 .p{{font-size:11.5px}} .a{{fill:#e9d3a2}} .b{{fill:#c79a5e}} .r{{fill:#d8c69a}}
 .f{{opacity:0;animation:xf {T}s linear infinite}}
-@keyframes xf{{0%{{opacity:0}}{fade:.3f}%{{opacity:1}}{2 * fade:.3f}%{{opacity:1}}{3 * fade:.3f}%{{opacity:0}}100%{{opacity:0}}}}
+@keyframes xf{{0%{{opacity:0}}{0.35 * fade:.3f}%{{opacity:1}}{fade:.3f}%{{opacity:1}}{1.35 * fade:.3f}%{{opacity:0}}100%{{opacity:0}}}}
 .ln{{font-size:13.5px;opacity:0;animation:in .4s ease-out forwards}}
 @keyframes in{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}
 .cur{{animation:bl 1s steps(1) infinite}}

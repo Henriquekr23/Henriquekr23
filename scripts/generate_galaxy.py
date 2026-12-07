@@ -5,7 +5,7 @@ depende de API nenhuma.
 
 Como a animação fica lisa:
 - cada frame é a mesma nuvem de partículas girada um pouquinho;
-- os frames fazem crossfade (dois sempre se misturando), então não há "salto";
+- a troca de quadros é em CSS com uma fusão curta: entre as trocas nada é redesenhado;
 - a galáxia tem simetria de 2 braços, então meia volta já fecha o loop.
 """
 
@@ -14,13 +14,14 @@ import os
 import random
 
 OUT = os.environ.get("OUT", "assets/galaxy-banner.svg")
-N = 90          # frames por meia volta
+N = 120         # quadros por meia volta (4 por segundo)
 T = 30.0        # segundos por meia volta (volta inteira = 60s)
+FADE = 0.35     # parte de cada passo usada na transição
 
 random.seed(11)
 COLS, ROWS = 112, 40
 CW, CH = 9.0, 12.6           # tamanho da célula (px)
-FS = 14                      # fonte
+FS = 15                      # 15px * 0.6em (monoespaçada) = 9px = CW                      # fonte
 VW, VH = 1100, 560           # viewBox
 OX = (VW - COLS * CW) / 2    # origem da grade
 OY = 34
@@ -56,8 +57,6 @@ for arm in range(2):
         a = t + off + random.gauss(0, 0.11)
         rr = r + random.gauss(0, 0.35 + r * 0.04)
         P.append((rr, a, 0.3 * math.exp(-r / 12)))
-for _ in range(5000):   # disco difuso
-    P.append((abs(random.gauss(0, 9)), random.random() * 6.2832, 0.02))
 for _ in range(10000):  # bojo
     P.append((abs(random.gauss(0, 1.3)), random.random() * 6.2832, 0.5))
 
@@ -80,7 +79,7 @@ def frame(phi):
         segs = []  # (classe ou None, texto)
         for xi in range(COLS):
             v = g[yi][xi]
-            if v <= 0.04:
+            if v <= 0.06:
                 ch, c = " ", None
             else:
                 k = min(len(RAMP) - 1, int(math.log1p(v * 2) * 2.0) + 1)
@@ -92,10 +91,14 @@ def frame(phi):
         if all(c is None for c, _ in segs):
             lines.append(None)
             continue
-        # linha inteira com textLength => cada caractere cai exatamente na grade
-        body = "".join(s if c is None else f'<tspan class="c{c}">{s}</tspan>' for c, s in segs)
+        # cada trecho começa na sua coluna exata (x), sem textLength: bem mais leve de desenhar
+        parts, col = [], 0
+        for c, s in segs:
+            if c is not None:
+                parts.append(f'<tspan x="{OX + col * CW:.0f}" class="c{c}">{s}</tspan>')
+            col += len(s)
         y = OY + yi * CH + CH * 0.8
-        lines.append(f'<text x="{OX:.1f}" y="{y:.1f}" textLength="{COLS * CW:.0f}" lengthAdjust="spacing">{body}</text>')
+        lines.append(f'<text y="{y:.0f}">{"".join(parts)}</text>')
     return lines
 
 
@@ -108,41 +111,45 @@ def main():
 <radialGradient id="veil" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#02050b" stop-opacity=".78"/><stop offset=".6" stop-color="#02050b" stop-opacity=".45"/><stop offset="1" stop-color="#02050b" stop-opacity="0"/></radialGradient>
 <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
 <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4fa3ff" stop-opacity="0"/><stop offset=".5" stop-color="#9fd0ff"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></linearGradient>
-<clipPath id="frame"><rect width="100%" height="100%" rx="16"/></clipPath>
-<filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>''')
-    fade = 100 / N
     o.append(f'''<style>
 text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:{FS}px;white-space:pre}}
 {"".join(f".c{i}{{fill:{c}}}" for i, c in enumerate(PALETTE))}
 .f{{opacity:0;animation:xf {T}s linear infinite}}
-@keyframes xf{{0%{{opacity:0}}{fade:.4f}%{{opacity:1}}{2 * fade:.4f}%{{opacity:1}}{3 * fade:.4f}%{{opacity:0}}100%{{opacity:0}}}}
-.s{{animation:tw ease-in-out infinite alternate}}
-@keyframes tw{{from{{opacity:.12}}to{{opacity:1}}}}
-.h{{animation:pulse 5s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}}
-@keyframes pulse{{from{{opacity:.65;transform:scale(.94)}}to{{opacity:1;transform:scale(1.06)}}}}
-.shoot{{animation:shoot 9s ease-in infinite;opacity:0}}
-@keyframes shoot{{0%{{transform:translate(0,0);opacity:0}}2%{{opacity:1}}9%{{transform:translate(-420px,190px);opacity:0}}100%{{opacity:0;transform:translate(-420px,190px)}}}}
-.title{{font-size:58px;font-weight:700;letter-spacing:6px}}
+@keyframes xf{{0%{{opacity:0}}{FADE * 100 / N:.4f}%{{opacity:1}}{100 / N:.4f}%{{opacity:1}}{(1 + FADE) * 100 / N:.4f}%{{opacity:0}}100%{{opacity:0}}}}
+.s{{animation:tw steps(1) infinite}}
+@keyframes tw{{0%{{opacity:.15}}25%{{opacity:.5}}50%{{opacity:1}}75%{{opacity:.5}}}}
+.h{{animation:hl 10s steps(1) infinite}}
+@keyframes hl{{0%{{opacity:.7}}25%{{opacity:.85}}50%{{opacity:1}}75%{{opacity:.85}}}}
+.shoot{{opacity:0;animation:shoot 9s ease-in infinite}}
+@keyframes shoot{{0%{{opacity:0;transform:translate(0,0)}}2%{{opacity:1}}9%{{opacity:0;transform:translate(-420px,190px)}}100%{{opacity:0;transform:translate(-420px,190px)}}}}
 .g1{{animation:gl1 3.2s steps(1) infinite}}
 .g2{{animation:gl2 3.2s steps(1) infinite}}
-@keyframes gl1{{0%,100%{{transform:translate(-2px,0)}}92%{{transform:translate(-6px,1px)}}95%{{transform:translate(3px,-1px)}}}}
-@keyframes gl2{{0%,100%{{transform:translate(2px,0)}}92%{{transform:translate(6px,-1px)}}95%{{transform:translate(-3px,1px)}}}}
+@keyframes gl1{{0%{{transform:translate(-2px,0)}}92%{{transform:translate(-6px,1px)}}95%{{transform:translate(3px,-1px)}}}}
+@keyframes gl2{{0%{{transform:translate(2px,0)}}92%{{transform:translate(6px,-1px)}}95%{{transform:translate(-3px,1px)}}}}
+.title{{font-size:58px;font-weight:700;letter-spacing:6px}}
 .sub{{font-size:17px;letter-spacing:7px;fill:#9cc8ff}}
 </style>''')
-    o.append('<g clip-path="url(#frame)">')
-    o.append('<rect width="100%" height="100%" fill="url(#bg)"/>')
+    o.append('<g>')
+    o.append('<rect width="100%" height="100%" rx="16" fill="url(#bg)"/>')
     for _ in range(170):
         x, y = rnd.uniform(6, VW - 6), rnd.uniform(6, VH - 6)
         ch = rnd.choice(["."] * 5 + ["·", "+", "*", "✦"])
         c = rnd.choice(["#ffffff", "#cfe0ff", "#ffe9c4", "#dfe8ff"])
-        o.append(f'<text class="s" x="{x:.0f}" y="{y:.0f}" fill="{c}" style="font-size:{rnd.choice([8, 9, 10, 12])}px;'
-                 f'animation-duration:{rnd.uniform(1.2, 4.5):.2f}s;animation-delay:{-rnd.uniform(0, 4):.2f}s">{ch}</text>')
+        fs, du, de = rnd.choice([8, 9, 10, 12]), rnd.uniform(1.2, 4.5), -rnd.uniform(0, 4)
+        if _ < 45:
+            o.append(f'<text class="s" x="{x:.0f}" y="{y:.0f}" fill="{c}" style="font-size:{fs}px;animation-duration:{du * 2:.2f}s;animation-delay:{de:.2f}s">{ch}</text>')
+        else:
+            o.append(f'<text x="{x:.0f}" y="{y:.0f}" fill="{c}" opacity="{rnd.uniform(.25, .8):.2f}" style="font-size:{fs}px">{ch}</text>')
     gx, gy = OX + cx * CW, OY + cy * CH
-    o.append(f'<ellipse class="h" cx="{gx:.0f}" cy="{gy:.0f}" rx="{COLS * CW * 0.42:.0f}" ry="{ROWS * CH * 0.4:.0f}" fill="url(#halo)"/>')
+    rx, ry = COLS * CW * 0.42, ROWS * CH * 0.4
+    o.append(f'<ellipse class="h" cx="{gx:.0f}" cy="{gy:.0f}" rx="{rx:.0f}" ry="{ry:.0f}" fill="url(#halo)"/>')
+    # Cada quadro é um grupo que só existe na tela durante o seu passo.
+    # A troca é feita em CSS: o navegador só redesenha quando algo muda de verdade,
+    # então entre uma troca e outra a galáxia não custa nada.
+    # FADE = fração do passo usada para fundir um quadro no outro (o resto fica parado).
     for i in range(N):
-        delay = i * T / N - T
-        o.append(f'<g class="f" style="animation-delay:{delay:.3f}s">')
+        o.append(f'<g class="f" style="animation-delay:{i * T / N - T:.3f}s">')
         o.extend(l for l in frame(-math.pi * i / N) if l)
         o.append('</g>')
     # estrelas cadentes
@@ -153,9 +160,10 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","
     ty = 92
     o.append(f'<ellipse cx="{VW / 2}" cy="{ty - 10}" rx="420" ry="80" fill="url(#veil)"/>')
     name = "HENRIQUE KÜMMEL"
-    o.append(f'<text class="title g1" x="50%" y="{ty}" text-anchor="middle" fill="#ff6b4a" opacity=".5">{name}</text>')
-    o.append(f'<text class="title g2" x="50%" y="{ty}" text-anchor="middle" fill="#4fc3ff" opacity=".55">{name}</text>')
-    o.append(f'<text class="title" x="50%" y="{ty}" text-anchor="middle" fill="#f2f7ff" filter="url(#glow)">{name}</text>')
+    for col, op, sgn in (("#ff6b4a", .5, -1), ("#4fc3ff", .55, 1)):
+        o.append(f'<text class="title {"g1" if sgn < 0 else "g2"}" x="50%" y="{ty}" text-anchor="middle" fill="{col}" opacity="{op}">{name}</text>')
+    o.append(f'<text class="title" x="50%" y="{ty}" text-anchor="middle" fill="none" stroke="#9fd0ff" stroke-width="6" stroke-opacity=".12" stroke-linejoin="round">{name}</text>')
+    o.append(f'<text class="title" x="50%" y="{ty}" text-anchor="middle" fill="#f2f7ff">{name}</text>')
     o.append(f'<text class="sub" x="50%" y="{ty + 34}" text-anchor="middle">SOFTWARE DEVELOPER</text>')
     o.append(f'<rect x="{VW / 2 - 190}" y="{ty + 48}" width="380" height="1.5" fill="url(#line)"/>')
     o.append('</g>')
