@@ -5,7 +5,7 @@ depende de API nenhuma.
 
 Como a animação fica lisa:
 - cada frame é a mesma nuvem de partículas girada um pouquinho;
-- a troca de quadros é em CSS com uma fusão curta: entre as trocas nada é redesenhado;
+- a troca de quadros é em CSS, com fusão contínua e no máximo 2 quadros visíveis;
 - a galáxia tem simetria de 2 braços, então meia volta já fecha o loop.
 """
 
@@ -14,9 +14,8 @@ import os
 import random
 
 OUT = os.environ.get("OUT", "assets/galaxy-banner.svg")
-N = 120         # quadros por meia volta (4 por segundo)
+N = 160         # quadros por meia volta (~5 por segundo)
 T = 30.0        # segundos por meia volta (volta inteira = 60s)
-FADE = 0.35     # parte de cada passo usada na transição
 
 random.seed(11)
 COLS, ROWS = 112, 40
@@ -116,7 +115,7 @@ def main():
 text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:{FS}px;white-space:pre}}
 {"".join(f".c{i}{{fill:{c}}}" for i, c in enumerate(PALETTE))}
 .f{{opacity:0;animation:xf {T}s linear infinite}}
-@keyframes xf{{0%{{opacity:0}}{FADE * 100 / N:.4f}%{{opacity:1}}{100 / N:.4f}%{{opacity:1}}{(1 + FADE) * 100 / N:.4f}%{{opacity:0}}100%{{opacity:0}}}}
+@keyframes xf{{0%{{opacity:0}}{100 / N:.4f}%{{opacity:1}}{200 / N:.4f}%{{opacity:1}}{200 / N + 0.0001:.4f}%{{opacity:0}}100%{{opacity:0}}}}
 .s{{animation:tw steps(1) infinite}}
 @keyframes tw{{0%{{opacity:.15}}25%{{opacity:.5}}50%{{opacity:1}}75%{{opacity:.5}}}}
 .h{{animation:hl 10s steps(1) infinite}}
@@ -147,7 +146,8 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","
     # Cada quadro é um grupo que só existe na tela durante o seu passo.
     # A troca é feita em CSS: o navegador só redesenha quando algo muda de verdade,
     # então entre uma troca e outra a galáxia não custa nada.
-    # FADE = fração do passo usada para fundir um quadro no outro (o resto fica parado).
+    # Cada quadro surge por cima do anterior ao longo de um passo inteiro (fusão contínua)
+    # e some de uma vez quando o próximo já está 100% visível: nunca mais de 2 na tela.
     for i in range(N):
         o.append(f'<g class="f" style="animation-delay:{i * T / N - T:.3f}s">')
         o.extend(l for l in frame(-math.pi * i / N) if l)
