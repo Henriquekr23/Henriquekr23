@@ -1,5 +1,5 @@
 """
-Gera streak.svg, langs.svg e year.svg a partir da API do GitHub (GraphQL + REST),
+Gera streak.svg, langs.svg, year.svg e orbit.svg a partir da API do GitHub (GraphQL + REST),
 no mesmo estilo visual do ascii-portrait.svg (fundo escuro, verde matrix, monoespaçada).
 
 Roda dentro do GitHub Actions (usa GITHUB_TOKEN / GH_TOKEN do ambiente).
@@ -10,6 +10,7 @@ commitados de volta no repositório pelo workflow.
 import os
 import sys
 import json
+import math
 import datetime
 import urllib.request
 
@@ -17,11 +18,15 @@ USERNAME = os.environ.get("STATS_USERNAME", "Henriquekr23")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 OUT_DIR = os.environ.get("OUT_DIR", "assets")
 
-GREEN = "#39ff88"
-WHITE = "#eafff2"
-DIM = "#123420"
-BG_TOP = "#03050a"
-BG_BOTTOM = "#010204"
+# paleta "espaço real" (mesma do galaxy-banner.svg)
+GREEN = "#4fa3ff"   # nome mantido por compatibilidade: é o azul de destaque
+WHITE = "#eef4ff"
+DIM = "#1b2a4a"
+BG_TOP = "#0b1a33"
+BG_BOTTOM = "#02050b"
+PINK = "#c1440e"    # Marte
+GOLD = "#ffd98a"
+BLUE = "#6ea8ff"
 
 RAMP = [":", "+", "#", "@"]  # quiet -> loud, same ramp used in ascii-portrait.svg
 
@@ -85,7 +90,7 @@ def fetch_languages(username):
         for lang, byte_count in langs.items():
             totals[lang] = totals.get(lang, 0) + byte_count
     ranked = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)
-    return ranked[:6]
+    return ranked[:6], [r for r in repos if not r.get("fork")]
 
 
 def compute_streaks(days):
@@ -222,6 +227,101 @@ def render_year(days, path):
         f.write(svg)
 
 
+# cores tiradas dos planetas de verdade
+LANG_COLORS = {
+    "Python": "#3f7fd6",        # Terra
+    "JavaScript": "#e8c27a",    # Vênus
+    "TypeScript": "#4b70dd",    # Netuno
+    "HTML": "#c1440e",          # Marte
+    "CSS": "#9fd8e0",           # Urano
+    "PLSQL": "#d8a46a", "PLpgSQL": "#d8a46a", "SQL": "#d8a46a",  # Júpiter
+    "Java": "#e3c58f",          # Saturno
+    "C#": "#8c8c94", "C": "#a8a8ad", "C++": "#8c8c94",            # Mercúrio
+    "Shell": "#7aa874",         # Terra (continentes)
+    "Go": "#7fd3e6", "Jupyter Notebook": "#d98c4a", "PHP": "#b0b8c8",
+    "Dockerfile": "#5b93e6",
+}
+
+
+def render_orbit(repos, path):
+    """Sistema solar dos repositórios.
+
+    Sol = você. Cada planeta = um repositório (os mais recentes ficam nas órbitas
+    de dentro e giram mais rápido, como em Kepler). Tamanho = tamanho do repo,
+    cor = linguagem principal, anel = repo com estrelas.
+    """
+    import hashlib
+
+    W, H = 860, 400
+    cx, cy = W / 2, H / 2 + 8
+    TILT = 0.36
+    repos = [r for r in repos if r.get("name", "").lower() != USERNAME.lower()]
+    repos.sort(key=lambda r: r.get("pushed_at") or "", reverse=True)
+    repos = repos[:7]
+
+    defs = f"""
+    <radialGradient id="sun" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#fffbe9"/><stop offset=".45" stop-color="{GOLD}"/><stop offset="1" stop-color="#ff8f4f"/></radialGradient>
+    <radialGradient id="corona" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".55"/><stop offset=".5" stop-color="#ff9a3c" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+    <radialGradient id="shade" cx="35%" cy="35%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>"""
+
+    bg = "".join(
+        f'<circle cx="{(k * 131) % W}" cy="{(k * 71) % H}" r="{0.4 + (k % 3) * 0.3:.1f}" fill="#fff" opacity="{0.15 + (k % 5) * 0.1:.2f}">'
+        f'<animate attributeName="opacity" values=".1;.8;.1" dur="{2 + k % 4}s" begin="{-(k % 7) * 0.4:.1f}s" repeatCount="indefinite"/></circle>'
+        for k in range(90)
+    )
+
+    back, front = [], []   # metade de trás da órbita / metade da frente
+    planets = []
+    n = max(1, len(repos))
+    for i, r in enumerate(repos):
+        rx = 95 + i * (330 / n)
+        ry = rx * TILT
+        period = round(9 * (rx / 95) ** 1.5, 2)          # 3a lei de Kepler, só pra ficar bonito
+        h = hashlib.md5(r["name"].encode()).digest()
+        phase = round(-period * h[0] / 255, 2)
+        size = 4 + min(9, math.log1p(r.get("size", 1)) * 0.9)
+        col = LANG_COLORS.get(r.get("language") or "", "#b0b8c8")
+        orbit = f"M {cx + rx:.1f} {cy:.1f} A {rx:.1f} {ry:.1f} 0 1 1 {cx - rx:.1f} {cy:.1f} A {rx:.1f} {ry:.1f} 0 1 1 {cx + rx:.1f} {cy:.1f}"
+        back.append(f'<path d="M {cx - rx:.1f} {cy:.1f} A {rx:.1f} {ry:.1f} 0 0 1 {cx + rx:.1f} {cy:.1f}" fill="none" stroke="#3d5577" stroke-opacity=".5" stroke-dasharray="2 4"/>')
+        front.append(f'<path d="M {cx + rx:.1f} {cy:.1f} A {rx:.1f} {ry:.1f} 0 0 1 {cx - rx:.1f} {cy:.1f}" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/>')
+        ring = ""
+        if r.get("stargazers_count", 0) > 0:
+            ring = f'<ellipse rx="{size * 1.9:.1f}" ry="{size * 0.55:.1f}" fill="none" stroke="{col}" stroke-opacity=".75" stroke-width="1.2" transform="rotate(-18)"/>'
+        lang = r.get("language") or "—"
+        name = r["name"] if len(r["name"]) <= 22 else r["name"][:21] + "…"
+        planets.append(f"""
+  <g>
+    <animateMotion dur="{period}s" begin="{phase}s" repeatCount="indefinite" path="{orbit}"/>
+    <circle r="{size * 2.4:.1f}" fill="{col}" opacity=".12"/>
+    <circle r="{size:.1f}" fill="{col}"/>
+    <circle r="{size:.1f}" fill="url(#shade)"/>
+    {ring}
+    <text y="{-size - 7:.1f}" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="{WHITE}">{name}</text>
+    <text y="{size + 13:.1f}" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#8fa6c8">{lang}</text>
+  </g>""")
+
+    legend = sorted({(r.get("language") or "—") for r in repos})
+    leg = "".join(
+        f'<circle cx="{24 + k * 110}" cy="{H - 18}" r="4" fill="{LANG_COLORS.get(l, "#b0b8c8")}"/>'
+        f'<text x="{33 + k * 110}" y="{H - 14}" font-family="Consolas, monospace" font-size="10" fill="#8fa6c8">{l}</text>'
+        for k, l in enumerate(legend[:7])
+    )
+    body = f"""
+  {bg}
+  <text x="20" y="26" font-family="Consolas, monospace" font-size="12" fill="{GREEN}" opacity=".9">&gt; orbit --repos --by-last-push</text>
+  <text x="{W - 20}" y="26" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#6f87ad">órbita de dentro = push mais recente · tamanho = tamanho do repo · anel = tem ⭐</text>
+  {"".join(back)}
+  <circle cx="{cx}" cy="{cy}" r="70" fill="url(#corona)"><animate attributeName="r" values="62;76;62" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="{cx}" cy="{cy}" r="26" fill="url(#sun)"/>
+  <text x="{cx}" y="{cy + 4}" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#4a2a10">HK</text>
+  {"".join(front)}
+  {"".join(planets)}
+  {leg}"""
+    svg = svg_shell(W, H, body, defs)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(svg)
+
+
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -234,8 +334,9 @@ def main():
     render_streak(total, current, longest, os.path.join(OUT_DIR, "streak.svg"))
     render_year(days, os.path.join(OUT_DIR, "year.svg"))
 
-    ranked = fetch_languages(USERNAME)
+    ranked, repos = fetch_languages(USERNAME)
     render_langs(ranked, os.path.join(OUT_DIR, "langs.svg"))
+    render_orbit(repos, os.path.join(OUT_DIR, "orbit.svg"))
 
     print(f"OK — total={total} current_streak={current} longest_streak={longest} langs={ranked}")
 

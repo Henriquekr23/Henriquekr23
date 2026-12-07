@@ -1,0 +1,623 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1a33"/><stop offset="1" stop-color="#02050b"/></linearGradient>
+<radialGradient id="pglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd98a" stop-opacity=".16"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre}
+.p{font-size:11.5px} .a{fill:#e9d3a2} .b{fill:#c79a5e} .r{fill:#d8c69a}
+.f{opacity:0;animation:xf 9.0s linear infinite}
+@keyframes xf{0%{opacity:0}2.778%{opacity:1}5.556%{opacity:1}8.333%{opacity:0}100%{opacity:0}}
+.ln{font-size:13.5px;opacity:0;animation:in .4s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.cur{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+</style>
+<rect width="860" height="270" rx="14" fill="url(#bg)"/>
+<circle cx="0" cy="0" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="137" cy="59" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="274" cy="118" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="411" cy="177" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="548" cy="236" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="685" cy="25" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="822" cy="84" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="99" cy="143" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="236" cy="202" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="373" cy="261" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="510" cy="50" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="647" cy="109" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="784" cy="168" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="61" cy="227" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="198" cy="16" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="335" cy="75" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="472" cy="134" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="609" cy="193" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="746" cy="252" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="23" cy="41" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="160" cy="100" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="297" cy="159" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="434" cy="218" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="571" cy="7" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="708" cy="66" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="845" cy="125" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="122" cy="184" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="259" cy="243" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="396" cy="32" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="533" cy="91" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="670" cy="150" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="807" cy="209" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="84" cy="268" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="221" cy="57" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="358" cy="116" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="495" cy="175" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="632" cy="234" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="769" cy="23" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="46" cy="82" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="183" cy="141" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="320" cy="200" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="457" cy="259" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="594" cy="48" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="731" cy="107" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="8" cy="166" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="145" cy="225" r=".6" fill="#fff" opacity="0.18"/>
+<circle cx="282" cy="14" r=".6" fill="#fff" opacity="0.26"/>
+<circle cx="419" cy="73" r=".6" fill="#fff" opacity="0.34"/>
+<circle cx="556" cy="132" r=".6" fill="#fff" opacity="0.10"/>
+<circle cx="693" cy="191" r=".6" fill="#fff" opacity="0.18"/>
+<rect x="0" y="0" width="860" height="30" rx="14" fill="#07101f"/><rect x="0" y="16" width="860" height="14" fill="#07101f"/>
+<circle cx="20" cy="15" r="5.5" fill="#ff5f57"/>
+<circle cx="38" cy="15" r="5.5" fill="#febc2e"/>
+<circle cx="56" cy="15" r="5.5" fill="#28c840"/>
+<text x="430.0" y="19" text-anchor="middle" font-size="12" fill="#5a7099">henrique@galaxy:~ — about.sh</text>
+<ellipse cx="162.0" cy="144.0" rx="150" ry="110" fill="url(#pglow)"/>
+<g class="f p" style="animation-delay:-9.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">++=--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">==+++++===-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">**###</tspan><tspan class="a">####**+=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@@%%##*+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%%%#</tspan><tspan class="b">#**++==-::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++====---:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+++++******</tspan><tspan class="a">+++==-:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#########**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*#####**++</tspan><tspan class="b">==-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=+++===</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">---</tspan><tspan class="a">---:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::..</tspan><tspan class="b">.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-8.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">+==--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">==++++++==-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">**##</tspan><tspan class="a">#####**+=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%#**+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%%</tspan><tspan class="b">##**++==--::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++====--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+++******</tspan><tspan class="a">**++==-:.</tspan><tspan class="b">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">####%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*#####**</tspan><tspan class="b">++=--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=++===-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">--</tspan><tspan class="a">----:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::...</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-8.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">+==--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++++++++=-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">*#</tspan><tspan class="a">##%%%##**+=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%##*++==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%</tspan><tspan class="b">##**+++==--::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=++****#</tspan><tspan class="a">#***++==-:.</tspan><tspan class="b">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">###%%%%##**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*####**</tspan><tspan class="b">++==--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">======-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">-</tspan><tspan class="a">-----::::.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::..</tspan><tspan class="b">.</tspan><tspan class="a">.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-8.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==---:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++++*++==-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">*</tspan><tspan class="a">#%%%%%##**+=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@%%##**++==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">##</tspan><tspan class="b">##***++===---:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+***#</tspan><tspan class="a">####***+=--:</tspan><tspan class="b">..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*###*</tspan><tspan class="b">*++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">--=---::::.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:.....</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-8.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==---:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++***++=--.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">#</tspan><tspan class="a">#%%%%%##*++=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@%%%##***++=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#</tspan><tspan class="b">##***+++===---::.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===-::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+*##</tspan><tspan class="a">######*++=-:</tspan><tspan class="b">...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">****</tspan><tspan class="b">*+++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-===--:::..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:..</tspan><tspan class="b">.</tspan><tspan class="a">.:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-7.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">===---</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=+****++=-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#%%%%%%##*+=-</tspan><tspan class="b">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%%###***++=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">#****++++====--::</tspan><tspan class="a">.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++*++++==--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=**</tspan><tspan class="a">##%%###**++=</tspan><tspan class="b">-:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">***</tspan><tspan class="b">*++++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">======-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--::..</tspan><tspan class="b">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:.</tspan><tspan class="b">.</tspan><tspan class="a">..:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-7.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">===---</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++****++=-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#%%%%%%##*+=-</tspan><tspan class="b">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%#####***+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">****++++++====--</tspan><tspan class="a">:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++****+++==--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=*</tspan><tspan class="a">##%%%%##**+=</tspan><tspan class="b">=-:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%####**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*</tspan><tspan class="b">**+++++====-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--::..</tspan><tspan class="b">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.....:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-7.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==----</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+*****+==-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@@%%%#**+=</tspan><tspan class="b">-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%######**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">**+++++++++===-</tspan><tspan class="a">-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++*****++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+</tspan><tspan class="a">*#%%%%###*+</tspan><tspan class="b">+=--:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%####**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">+</tspan><tspan class="b">++++++++==</tspan><tspan class="a">==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--:..</tspan><tspan class="b">..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.</tspan><tspan class="b">.</tspan><tspan class="a">..::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-7.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==----</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+****++=--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@@%%%#*+</tspan><tspan class="b">+=-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%%#####**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++++++=</tspan><tspan class="a">=-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*****+++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+</tspan><tspan class="a">#%%%%%##*</tspan><tspan class="b">*+==-::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">++++++++++</tspan><tspan class="a">+==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--:.</tspan><tspan class="b">...</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">...:::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-6.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">****++==--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@%%%##*</tspan><tspan class="b">+==-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">##%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++**+++</tspan><tspan class="a">+==-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+****+++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">+#%%%%##*</tspan><tspan class="b">*++==-::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">++++++++</tspan><tspan class="a">+++==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===---:</tspan><tspan class="b">....</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="b">.</tspan><tspan class="a">..:::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-6.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">****++==--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@%%##*</tspan><tspan class="b">*+==-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">##%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++*******</tspan><tspan class="a">++==-:</tspan><tspan class="b">.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+***++++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#%%%##</tspan><tspan class="b">#*++==--::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%%##**+==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=++++**</tspan><tspan class="a">**+++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===--:</tspan><tspan class="b">:...</tspan><tspan class="a">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">..::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-6.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">***++===--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%%%#*</tspan><tspan class="b">*++==-</tspan><tspan class="a">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++******</tspan><tspan class="a">***+==-</tspan><tspan class="b">:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+**+++++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#%%##</tspan><tspan class="b">#**++==--::..</tspan><tspan class="a">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**+==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=++**</tspan><tspan class="a">*****++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===--</tspan><tspan class="b">::..</tspan><tspan class="a">..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">..::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-6.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">**+++===--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%%#</tspan><tspan class="b">#**++==</tspan><tspan class="a">-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%%@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">++***###</tspan><tspan class="a">#***+==</tspan><tspan class="b">-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*###</tspan><tspan class="b">##**++===--::..</tspan><tspan class="a">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%##**++==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=+**</tspan><tspan class="a">******++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">==--</tspan><tspan class="b">-::..</tspan><tspan class="a">.:</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.:::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-5.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">*+++====--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%#</tspan><tspan class="b">#***++=</tspan><tspan class="a">=-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%@@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+**###</tspan><tspan class="a">####**+</tspan><tspan class="b">=-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*##</tspan><tspan class="b">#***+++===---:.</tspan><tspan class="a">..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%###**++==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=+*</tspan><tspan class="a">*###***++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">==-</tspan><tspan class="b">-:::.</tspan><tspan class="a">..:</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.:::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-5.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==+=-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++++====---:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%#</tspan><tspan class="b">##***++</tspan><tspan class="a">+==-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%@@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*###</tspan><tspan class="a">%####*+</tspan><tspan class="b">+=-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#</tspan><tspan class="b">#***++++====--:</tspan><tspan class="a">:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%###***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">+*</tspan><tspan class="a">*####***++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">--</tspan><tspan class="b">--:::</tspan><tspan class="a">..::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::::.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-5.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=++=-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++++====---:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">##</tspan><tspan class="b">##*****</tspan><tspan class="a">+++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*#</tspan><tspan class="a">%%%%##*</tspan><tspan class="b">*+==-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*</tspan><tspan class="b">****++++++====-</tspan><tspan class="a">::..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%####***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">+</tspan><tspan class="a">*#####***+==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-===+==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-</tspan><tspan class="b">---::</tspan><tspan class="a">:.:::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::::.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-5.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=+==-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+++=======-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#</tspan><tspan class="b">##****</tspan><tspan class="a">***++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">*#</tspan><tspan class="a">#%%%###</tspan><tspan class="b">*++=--:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">+</tspan><tspan class="b">***++++++++==</tspan><tspan class="a">=--:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">########***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">+*#####**++=-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">==+++==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-</tspan><tspan class="b">----</tspan><tspan class="a">::::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::::..</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-4.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">++=--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=+++======-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">######</tspan><tspan class="a">#***++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@@%%##*+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">*</tspan><tspan class="a">#%%%%#</tspan><tspan class="b">#**+==--:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++====---:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+++++++++++++</tspan><tspan class="a">==--:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#########**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*######**++</tspan><tspan class="b">=-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">==+++==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">----</tspan><tspan class="a">--:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::::..</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-4.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">++=--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">==+++++===-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">**###</tspan><tspan class="a">####**+=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@@%%##*+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%%%#</tspan><tspan class="b">#**++==-::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++====---:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+++++******</tspan><tspan class="a">+++==-:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#########**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*#####**++</tspan><tspan class="b">==-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=+++===</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">---</tspan><tspan class="a">---:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::..</tspan><tspan class="b">.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-4.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">+==--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">==++++++==-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">**##</tspan><tspan class="a">#####**+=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%#**+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%%</tspan><tspan class="b">##**++==--::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++====--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+++******</tspan><tspan class="a">**++==-:.</tspan><tspan class="b">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">####%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*#####**</tspan><tspan class="b">++=--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=++===-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">--</tspan><tspan class="a">----:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::...</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-4.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">+==--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++++++++=-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">*#</tspan><tspan class="a">##%%%##**+=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%##*++==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#%%</tspan><tspan class="b">##**+++==--::..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=++****#</tspan><tspan class="a">#***++==-:.</tspan><tspan class="b">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">###%%%%##**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*####**</tspan><tspan class="b">++==--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">======-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">-</tspan><tspan class="a">-----::::.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::..</tspan><tspan class="b">.</tspan><tspan class="a">.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-3.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==---:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++++*++==-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">*</tspan><tspan class="a">#%%%%%##**+=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@%%##**++==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">##</tspan><tspan class="b">##***++===---:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===--:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+***#</tspan><tspan class="a">####***+=--:</tspan><tspan class="b">..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*###*</tspan><tspan class="b">*++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">--=---::::.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:.....</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-3.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==---:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=++***++=--.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">#</tspan><tspan class="a">#%%%%%##*++=:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@%%%##***++=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="a">#</tspan><tspan class="b">##***+++===---::.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++++===-::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=+*##</tspan><tspan class="a">######*++=-:</tspan><tspan class="b">...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">****</tspan><tspan class="b">*+++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">=====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-===--:::..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:..</tspan><tspan class="b">.</tspan><tspan class="a">.:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-3.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">===---</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=+****++=-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#%%%%%%##*+=-</tspan><tspan class="b">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%%###***++=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">#****++++====--::</tspan><tspan class="a">.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++*++++==--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=**</tspan><tspan class="a">##%%###**++=</tspan><tspan class="b">-:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">***</tspan><tspan class="b">*++++===--</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">======-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--::..</tspan><tspan class="b">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:.</tspan><tspan class="b">.</tspan><tspan class="a">..:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-3.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">===---</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++****++=-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#%%%%%%##*+=-</tspan><tspan class="b">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%#####***+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">****++++++====--</tspan><tspan class="a">:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++****+++==--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">=*</tspan><tspan class="a">##%%%%##**+=</tspan><tspan class="b">=-:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%####**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*</tspan><tspan class="b">**+++++====-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--::..</tspan><tspan class="b">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.....:</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-2.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==----</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+*****+==-:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@@%%%#**+=</tspan><tspan class="b">-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%######**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">**+++++++++===-</tspan><tspan class="a">-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++*****++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+</tspan><tspan class="a">*#%%%%###*+</tspan><tspan class="b">+=--:...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%####**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">+</tspan><tspan class="b">++++++++==</tspan><tspan class="a">==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--:..</tspan><tspan class="b">..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.</tspan><tspan class="b">.</tspan><tspan class="a">..::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-2.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==----</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+****++=--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@@%%%#*+</tspan><tspan class="b">+=-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%%%%#####**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++++++=</tspan><tspan class="a">=-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*****+++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+</tspan><tspan class="a">#%%%%%##*</tspan><tspan class="b">*+==-::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">++++++++++</tspan><tspan class="a">+==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">====--:.</tspan><tspan class="b">...</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">...:::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-2.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">****++==--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@%%%##*</tspan><tspan class="b">+==-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">##%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++**+++</tspan><tspan class="a">+==-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+****+++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">+#%%%%##*</tspan><tspan class="b">*++==-::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">++++++++</tspan><tspan class="a">+++==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-====--</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===---:</tspan><tspan class="b">....</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="b">.</tspan><tspan class="a">..:::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-2.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">****++==--:.</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%@%%##*</tspan><tspan class="b">*+==-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">##%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++*******</tspan><tspan class="a">++==-:</tspan><tspan class="b">.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+***++++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#%%%##</tspan><tspan class="b">#*++==--::...</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%%##**+==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=++++**</tspan><tspan class="a">**+++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-=====-</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===--:</tspan><tspan class="b">:...</tspan><tspan class="a">.</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">..::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-1.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">***++===--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%%%#*</tspan><tspan class="b">*++==-</tspan><tspan class="a">:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%%%%%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++******</tspan><tspan class="a">***+==-</tspan><tspan class="b">:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+**+++++====--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#%%##</tspan><tspan class="b">#**++==--::..</tspan><tspan class="a">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">##%%%%###**+==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=++**</tspan><tspan class="a">*****++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">===--</tspan><tspan class="b">::..</tspan><tspan class="a">..</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">..::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-1.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">**+++===--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%%#</tspan><tspan class="b">#**++==</tspan><tspan class="a">-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%%@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">++***###</tspan><tspan class="a">#***+==</tspan><tspan class="b">-:.</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*###</tspan><tspan class="b">##**++===--::..</tspan><tspan class="a">.</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%%##**++==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=+**</tspan><tspan class="a">******++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">==--</tspan><tspan class="b">-::..</tspan><tspan class="a">.:</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.:::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-1.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=====-</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">*+++====--::</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%%#</tspan><tspan class="b">#***++=</tspan><tspan class="a">=-:</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">#%@@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+**###</tspan><tspan class="a">####**+</tspan><tspan class="b">=-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*##</tspan><tspan class="b">#***+++===---:.</tspan><tspan class="a">..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%###**++==-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">=+*</tspan><tspan class="a">*###***++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">==-</tspan><tspan class="b">-:::.</tspan><tspan class="a">..:</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">.:::::</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-1.000s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">==+=-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++++====---:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">%%#</tspan><tspan class="b">##***++</tspan><tspan class="a">+==-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%%@@@@%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*###</tspan><tspan class="a">%####*+</tspan><tspan class="b">+=-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*#</tspan><tspan class="b">#***++++====--:</tspan><tspan class="a">:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%%###***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">+*</tspan><tspan class="a">*####***++=</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-======</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">--</tspan><tspan class="b">--:::</tspan><tspan class="a">..::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::::.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-0.750s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=++=-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">++++====---:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">##</tspan><tspan class="b">##*****</tspan><tspan class="a">+++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">+*#</tspan><tspan class="a">%%%%##*</tspan><tspan class="b">*+==-:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">*</tspan><tspan class="b">****++++++====-</tspan><tspan class="a">::..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#%%%####***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="b">+</tspan><tspan class="a">*#####***+==</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">-===+==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">:....</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-</tspan><tspan class="b">---::</tspan><tspan class="a">:.:::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">:::::.</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-0.500s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">=+==-:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">+++=======-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="a">#</tspan><tspan class="b">##****</tspan><tspan class="a">***++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@%%%##**+=-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">*#</tspan><tspan class="a">#%%%###</tspan><tspan class="b">*++=--:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">+++++++++===--::..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="a">+</tspan><tspan class="b">***++++++++==</tspan><tspan class="a">=--:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">########***++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">+*#####**++=-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">==+++==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="a">-</tspan><tspan class="b">----</tspan><tspan class="a">::::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::::..</tspan>                 </text>
+</g>
+<g class="f p" style="animation-delay:-0.250s">
+<text x="22" y="76" textLength="280" lengthAdjust="spacing">                 <tspan class="b">++=--:</tspan>                 </text>
+<text x="22" y="88" textLength="280" lengthAdjust="spacing">              <tspan class="b">=+++======-:</tspan>              </text>
+<text x="22" y="100" textLength="280" lengthAdjust="spacing">             <tspan class="b">######</tspan><tspan class="a">#***++=-</tspan><tspan class="r">--------</tspan>     </text>
+<text x="22" y="112" textLength="280" lengthAdjust="spacing">            <tspan class="a">%@@@@@%%##*+==-:</tspan><tspan class="r">--------</tspan>    </text>
+<text x="22" y="124" textLength="280" lengthAdjust="spacing">           <tspan class="b">*</tspan><tspan class="a">#%%%%#</tspan><tspan class="b">#**+==--:..</tspan>     <tspan class="r">--</tspan>    </text>
+<text x="22" y="136" textLength="280" lengthAdjust="spacing">           <tspan class="b">++++++++====---:..</tspan>   <tspan class="r">----</tspan>    </text>
+<text x="22" y="148" textLength="280" lengthAdjust="spacing">         <tspan class="r">=</tspan><tspan class="b">+++++++++++++</tspan><tspan class="a">==--:..</tspan><tspan class="r">====</tspan>      </text>
+<text x="22" y="160" textLength="280" lengthAdjust="spacing">       <tspan class="r">----</tspan><tspan class="a">#########**++=-:</tspan><tspan class="r">-----</tspan>        </text>
+<text x="22" y="172" textLength="280" lengthAdjust="spacing">     <tspan class="r">----</tspan>  <tspan class="a">*######**++</tspan><tspan class="b">=-</tspan><tspan class="r">------</tspan>          </text>
+<text x="22" y="184" textLength="280" lengthAdjust="spacing">     <tspan class="r">--</tspan>     <tspan class="b">==+++==</tspan><tspan class="r">-------</tspan><tspan class="b">..</tspan>            </text>
+<text x="22" y="196" textLength="280" lengthAdjust="spacing">     <tspan class="r">-----------------</tspan><tspan class="b">::...</tspan>             </text>
+<text x="22" y="208" textLength="280" lengthAdjust="spacing">      <tspan class="r">---------</tspan><tspan class="b">----</tspan><tspan class="a">--:::::</tspan>              </text>
+<text x="22" y="220" textLength="280" lengthAdjust="spacing">                 <tspan class="a">::::..</tspan>                 </text>
+</g>
+<text class="ln" x="330" y="66" style="animation-delay:0.30s"><tspan fill="#4fc3ff">❯</tspan> <tspan fill="#f2f7ff">whoami</tspan></text>
+<text class="ln" x="330" y="89" style="animation-delay:0.65s"><tspan fill="#6ea8ff">name    </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">Henrique Kümmel</tspan></text>
+<text class="ln" x="330" y="112" style="animation-delay:1.00s"><tspan fill="#6ea8ff">role    </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">Software Developer @ Polícia Federal</tspan></text>
+<text class="ln" x="330" y="135" style="animation-delay:1.35s"><tspan fill="#6ea8ff">study   </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">Computer Science @ Universidade Católica de Brasília</tspan></text>
+<text class="ln" x="330" y="158" style="animation-delay:1.70s"><tspan fill="#6ea8ff">stack   </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">Python · Oracle APEX · PL/SQL · Docker · Linux</tspan></text>
+<text class="ln" x="330" y="181" style="animation-delay:2.05s"><tspan fill="#6ea8ff">mission </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">always exploring new tech and improving my craft</tspan></text>
+<text class="ln" x="330" y="204" style="animation-delay:2.40s"><tspan fill="#6ea8ff">orbit   </tspan><tspan fill="#3d5577">: </tspan><tspan fill="#e6eefc">fascinated by the universe and its galaxies</tspan></text>
+<text class="ln" x="330" y="233" style="animation-delay:2.75s"><tspan fill="#4fc3ff">❯</tspan> <tspan fill="#f2f7ff">ping --socials</tspan></text>
+<text class="ln" x="462" y="233" style="animation-delay:3.10s"><tspan class="cur" fill="#f2f7ff">█</tspan></text>
+<rect x=".5" y=".5" width="859" height="269" rx="14" fill="none" stroke="#1b2a4a"/>
+</svg>
