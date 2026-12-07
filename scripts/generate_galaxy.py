@@ -1,14 +1,10 @@
 """
-Gera assets/galaxy-banner.svg: galáxia espiral em ASCII, colorida e girando,
+Gera assets/galaxy-banner.svg: galáxia espiral em ASCII, colorida,
 com o nome por cima. Roda uma vez (python scripts/generate_galaxy.py); não
 depende de API nenhuma.
 
-Por que é leve:
-- cada quadro é a mesma nuvem de partículas girada 2 graus;
-- só o quadro da vez fica visível (visibility), então o navegador desenha
-  1 quadro, e só quando ele troca (4,5 vezes por segundo);
-- as estrelas, o halo e o efeito no nome mudam em degraus, nunca continuamente;
-- a galáxia tem 2 braços simétricos, então meia volta já fecha o loop.
+Imagem estática (leve): a galáxia e o nome são desenhados uma única vez;
+a única animação são ~30 estrelinhas do fundo piscando.
 """
 
 import math
@@ -16,8 +12,6 @@ import os
 import random
 
 OUT = os.environ.get("OUT", "assets/galaxy-banner.svg")
-N = 90          # quadros por meia volta
-T = 20.0        # segundos por meia volta (volta inteira = 40s)
 
 random.seed(11)
 COLS, ROWS = 112, 40
@@ -112,22 +106,11 @@ def main():
 <radialGradient id="veil" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#02050b" stop-opacity=".78"/><stop offset=".6" stop-color="#02050b" stop-opacity=".45"/><stop offset="1" stop-color="#02050b" stop-opacity="0"/></radialGradient>
 <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4fa3ff" stop-opacity="0"/><stop offset=".5" stop-color="#9fd0ff"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></linearGradient>
 </defs>''')
-    # troca seca: só o quadro da vez fica visível; quadros com visibility:hidden
-    # não são desenhados, então o navegador só pinta 1 quadro e só quando ele muda
-    CSS_F = (f".f{{visibility:hidden;animation:xf {T}s step-end infinite}}"
-             f"@keyframes xf{{0%{{visibility:visible}}{100 / N:.4f}%{{visibility:hidden}}100%{{visibility:hidden}}}}")
     o.append(f'''<style>
 text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:{FS}px;white-space:pre}}
 {"".join(f".c{i}{{fill:{c}}}" for i, c in enumerate(PALETTE))}
-{CSS_F}
-.s{{animation:tw steps(1) infinite}}
-@keyframes tw{{0%{{opacity:.15}}25%{{opacity:.5}}50%{{opacity:1}}75%{{opacity:.5}}}}
-.h{{animation:hl 10s steps(1) infinite}}
-@keyframes hl{{0%{{opacity:.7}}25%{{opacity:.85}}50%{{opacity:1}}75%{{opacity:.85}}}}
-.g1{{animation:gl1 3.2s steps(1) infinite}}
-.g2{{animation:gl2 3.2s steps(1) infinite}}
-@keyframes gl1{{0%{{transform:translate(-2px,0)}}92%{{transform:translate(-6px,1px)}}95%{{transform:translate(3px,-1px)}}}}
-@keyframes gl2{{0%{{transform:translate(2px,0)}}92%{{transform:translate(6px,-1px)}}95%{{transform:translate(-3px,1px)}}}}
+.s{{animation:tw ease-in-out infinite alternate}}
+@keyframes tw{{from{{opacity:.15}}to{{opacity:1}}}}
 .title{{font-size:58px;font-weight:700;letter-spacing:6px}}
 .sub{{font-size:17px;letter-spacing:7px;fill:#9cc8ff}}
 </style>''')
@@ -137,27 +120,24 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","
         x, y = rnd.uniform(6, VW - 6), rnd.uniform(6, VH - 6)
         ch = rnd.choice(["."] * 5 + ["·", "+", "*", "✦"])
         c = rnd.choice(["#ffffff", "#cfe0ff", "#ffe9c4", "#dfe8ff"])
-        fs, du, de = rnd.choice([8, 9, 10, 12]), rnd.uniform(1.2, 4.5), -rnd.uniform(0, 4)
-        if _ < 45:
+        fs, du, de = rnd.choice([8, 9, 10, 12]), rnd.uniform(1.5, 3.5), -rnd.uniform(0, 4)
+        if _ < 30:
             o.append(f'<text class="s" x="{x:.0f}" y="{y:.0f}" fill="{c}" style="font-size:{fs}px;animation-duration:{du * 2:.2f}s;animation-delay:{de:.2f}s">{ch}</text>')
         else:
             o.append(f'<text x="{x:.0f}" y="{y:.0f}" fill="{c}" opacity="{rnd.uniform(.25, .8):.2f}" style="font-size:{fs}px">{ch}</text>')
     gx, gy = OX + cx * CW, OY + cy * CH
     rx, ry = COLS * CW * 0.42, ROWS * CH * 0.4
-    o.append(f'<ellipse class="h" cx="{gx:.0f}" cy="{gy:.0f}" rx="{rx:.0f}" ry="{ry:.0f}" fill="url(#halo)"/>')
+    o.append(f'<ellipse cx="{gx:.0f}" cy="{gy:.0f}" rx="{rx:.0f}" ry="{ry:.0f}" fill="url(#halo)"/>')
     # Cada quadro é um grupo que só existe na tela durante o seu passo.
     # A troca é feita em CSS: o navegador só redesenha quando algo muda de verdade,
     # então entre uma troca e outra a galáxia não custa nada.
-    for i in range(N):
-        o.append(f'<g class="f" style="animation-delay:{i * T / N - T:.3f}s">')
-        o.extend(l for l in frame(-math.pi * i / N) if l)
-        o.append('</g>')
+    o.extend(l for l in frame(-0.35) if l)   # galáxia parada
     # nome por cima
     ty = 92
     o.append(f'<ellipse cx="{VW / 2}" cy="{ty - 10}" rx="420" ry="80" fill="url(#veil)"/>')
     name = "HENRIQUE KÜMMEL"
     for col, op, sgn in (("#ff6b4a", .5, -1), ("#4fc3ff", .55, 1)):
-        o.append(f'<text class="title {"g1" if sgn < 0 else "g2"}" x="50%" y="{ty}" text-anchor="middle" fill="{col}" opacity="{op}">{name}</text>')
+        o.append(f'<text class="title" transform="translate({2 * sgn} 0)" x="50%" y="{ty}" text-anchor="middle" fill="{col}" opacity="{op}">{name}</text>')
     o.append(f'<text class="title" x="50%" y="{ty}" text-anchor="middle" fill="none" stroke="#9fd0ff" stroke-width="6" stroke-opacity=".12" stroke-linejoin="round">{name}</text>')
     o.append(f'<text class="title" x="50%" y="{ty}" text-anchor="middle" fill="#f2f7ff">{name}</text>')
     o.append(f'<text class="sub" x="50%" y="{ty + 34}" text-anchor="middle">SOFTWARE DEVELOPER</text>')
