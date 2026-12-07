@@ -3,10 +3,12 @@ Gera assets/galaxy-banner.svg: galáxia espiral em ASCII, colorida e girando,
 com o nome por cima. Roda uma vez (python scripts/generate_galaxy.py); não
 depende de API nenhuma.
 
-Como a animação fica lisa:
-- cada frame é a mesma nuvem de partículas girada um pouquinho;
-- a troca de quadros é em CSS, com fusão contínua e no máximo 2 quadros visíveis;
-- a galáxia tem simetria de 2 braços, então meia volta já fecha o loop.
+Por que é leve:
+- cada quadro é a mesma nuvem de partículas girada 2 graus;
+- só o quadro da vez fica visível (visibility), então o navegador desenha
+  1 quadro, e só quando ele troca (4,5 vezes por segundo);
+- as estrelas, o halo e o efeito no nome mudam em degraus, nunca continuamente;
+- a galáxia tem 2 braços simétricos, então meia volta já fecha o loop.
 """
 
 import math
@@ -14,8 +16,8 @@ import os
 import random
 
 OUT = os.environ.get("OUT", "assets/galaxy-banner.svg")
-N = 160         # quadros por meia volta (~5 por segundo)
-T = 30.0        # segundos por meia volta (volta inteira = 60s)
+N = 90          # quadros por meia volta
+T = 20.0        # segundos por meia volta (volta inteira = 40s)
 
 random.seed(11)
 COLS, ROWS = 112, 40
@@ -108,20 +110,20 @@ def main():
 <radialGradient id="bg" cx="50%" cy="58%" r="75%"><stop offset="0" stop-color="#0f2140"/><stop offset=".5" stop-color="#07101f"/><stop offset="1" stop-color="#02050b"/></radialGradient>
 <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".38"/><stop offset=".35" stop-color="#4f8cff" stop-opacity=".14"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
 <radialGradient id="veil" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#02050b" stop-opacity=".78"/><stop offset=".6" stop-color="#02050b" stop-opacity=".45"/><stop offset="1" stop-color="#02050b" stop-opacity="0"/></radialGradient>
-<linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
 <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4fa3ff" stop-opacity="0"/><stop offset=".5" stop-color="#9fd0ff"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></linearGradient>
 </defs>''')
+    # troca seca: só o quadro da vez fica visível; quadros com visibility:hidden
+    # não são desenhados, então o navegador só pinta 1 quadro e só quando ele muda
+    CSS_F = (f".f{{visibility:hidden;animation:xf {T}s step-end infinite}}"
+             f"@keyframes xf{{0%{{visibility:visible}}{100 / N:.4f}%{{visibility:hidden}}100%{{visibility:hidden}}}}")
     o.append(f'''<style>
 text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:{FS}px;white-space:pre}}
 {"".join(f".c{i}{{fill:{c}}}" for i, c in enumerate(PALETTE))}
-.f{{opacity:0;animation:xf {T}s linear infinite}}
-@keyframes xf{{0%{{opacity:0}}{100 / N:.4f}%{{opacity:1}}{200 / N:.4f}%{{opacity:1}}{200 / N + 0.0001:.4f}%{{opacity:0}}100%{{opacity:0}}}}
+{CSS_F}
 .s{{animation:tw steps(1) infinite}}
 @keyframes tw{{0%{{opacity:.15}}25%{{opacity:.5}}50%{{opacity:1}}75%{{opacity:.5}}}}
 .h{{animation:hl 10s steps(1) infinite}}
 @keyframes hl{{0%{{opacity:.7}}25%{{opacity:.85}}50%{{opacity:1}}75%{{opacity:.85}}}}
-.shoot{{opacity:0;animation:shoot 9s ease-in infinite}}
-@keyframes shoot{{0%{{opacity:0;transform:translate(0,0)}}2%{{opacity:1}}9%{{opacity:0;transform:translate(-420px,190px)}}100%{{opacity:0;transform:translate(-420px,190px)}}}}
 .g1{{animation:gl1 3.2s steps(1) infinite}}
 .g2{{animation:gl2 3.2s steps(1) infinite}}
 @keyframes gl1{{0%{{transform:translate(-2px,0)}}92%{{transform:translate(-6px,1px)}}95%{{transform:translate(3px,-1px)}}}}
@@ -146,16 +148,10 @@ text{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","
     # Cada quadro é um grupo que só existe na tela durante o seu passo.
     # A troca é feita em CSS: o navegador só redesenha quando algo muda de verdade,
     # então entre uma troca e outra a galáxia não custa nada.
-    # Cada quadro surge por cima do anterior ao longo de um passo inteiro (fusão contínua)
-    # e some de uma vez quando o próximo já está 100% visível: nunca mais de 2 na tela.
     for i in range(N):
         o.append(f'<g class="f" style="animation-delay:{i * T / N - T:.3f}s">')
         o.extend(l for l in frame(-math.pi * i / N) if l)
         o.append('</g>')
-    # estrelas cadentes
-    for sx, sy, d in [(VW - 60, 40, 0), (VW - 300, 20, -4.5)]:
-        o.append(f'<g class="shoot" style="animation-delay:{d}s"><line x1="{sx}" y1="{sy}" x2="{sx + 110}" y2="{sy - 50}" '
-                 f'stroke="url(#tail)" stroke-width="1.6" transform="rotate(180 {sx} {sy})"/><circle cx="{sx}" cy="{sy}" r="2" fill="#fff"/></g>')
     # nome por cima
     ty = 92
     o.append(f'<ellipse cx="{VW / 2}" cy="{ty - 10}" rx="420" ry="80" fill="url(#veil)"/>')
