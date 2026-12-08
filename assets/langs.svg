@@ -30,15 +30,15 @@
     <rect x="130" y="125" width="0" height="12" fill="#4fa3ff" rx="2">
       <animate attributeName="width" from="0" to="26.7" dur="0.8s" begin="0.34s" fill="freeze"/>
     </rect>
-    <text x="20" y="166" font-family="Consolas, monospace" font-size="12" fill="#eef4ff">Java</text>
+    <text x="20" y="166" font-family="Consolas, monospace" font-size="12" fill="#eef4ff">Python</text>
     <rect x="130" y="155" width="200" height="12" fill="#1b2a4a" rx="2"/>
     <rect x="130" y="155" width="0" height="12" fill="#4fa3ff" rx="2">
-      <animate attributeName="width" from="0" to="23.9" dur="0.8s" begin="0.42s" fill="freeze"/>
+      <animate attributeName="width" from="0" to="25.6" dur="0.8s" begin="0.42s" fill="freeze"/>
     </rect>
-    <text x="20" y="196" font-family="Consolas, monospace" font-size="12" fill="#eef4ff">Python</text>
+    <text x="20" y="196" font-family="Consolas, monospace" font-size="12" fill="#eef4ff">Java</text>
     <rect x="130" y="185" width="200" height="12" fill="#1b2a4a" rx="2"/>
     <rect x="130" y="185" width="0" height="12" fill="#4fa3ff" rx="2">
-      <animate attributeName="width" from="0" to="23.1" dur="0.8s" begin="0.5s" fill="freeze"/>
+      <animate attributeName="width" from="0" to="23.9" dur="0.8s" begin="0.5s" fill="freeze"/>
     </rect>
   <rect x="0.5" y="0.5" width="379" height="239" rx="10" fill="none" stroke="#1b2a4a" stroke-width="1"/>
 </svg>
