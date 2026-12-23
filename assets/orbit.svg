@@ -21,22 +21,22 @@
   <path d="M 525.0 208.0 A 95.0 34.2 0 0 1 335.0 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 572.1 208.0 A 142.1 51.2 0 0 1 287.9 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 619.3 208.0 A 189.3 68.1 0 0 1 240.7 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 666.4 208.0 A 236.4 85.1 0 0 1 193.6 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 713.6 208.0 A 283.6 102.1 0 0 1 146.4 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 760.7 208.0 A 330.7 119.1 0 0 1 99.3 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/><path d="M 807.9 208.0 A 377.9 136.0 0 0 1 52.1 208.0" fill="none" stroke="#5a7ba8" stroke-opacity=".55"/>
   
   <g>
-    <animateMotion dur="9.0s" begin="-7.94s" repeatCount="indefinite" path="M 525.0 208.0 A 95.0 34.2 0 1 1 335.0 208.0 A 95.0 34.2 0 1 1 525.0 208.0"/>
+    <animateMotion dur="9.0s" begin="-0.67s" repeatCount="indefinite" path="M 525.0 208.0 A 95.0 34.2 0 1 1 335.0 208.0 A 95.0 34.2 0 1 1 525.0 208.0"/>
+    <circle r="26.8" fill="#4b70dd" opacity=".12"/>
+    <circle r="11.1" fill="#4b70dd"/>
+    <circle r="11.1" fill="url(#shade)"/>
+    <ellipse rx="21.2" ry="6.1" fill="none" stroke="#4b70dd" stroke-opacity=".75" stroke-width="1.2" transform="rotate(-18)"/>
+    <text y="-18.1" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#eef4ff">Memento</text>
+    <text y="24.1" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#8fa6c8">TypeScript</text>
+  </g>
+  <g>
+    <animateMotion dur="16.47s" begin="-14.53s" repeatCount="indefinite" path="M 572.1 208.0 A 142.1 51.2 0 1 1 287.9 208.0 A 142.1 51.2 0 1 1 572.1 208.0"/>
     <circle r="24.7" fill="#b0b8c8" opacity=".12"/>
     <circle r="10.3" fill="#b0b8c8"/>
     <circle r="10.3" fill="url(#shade)"/>
     
     <text y="-17.3" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#eef4ff">Zelo</text>
     <text y="23.3" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#8fa6c8">Kotlin</text>
-  </g>
-  <g>
-    <animateMotion dur="16.47s" begin="-1.23s" repeatCount="indefinite" path="M 572.1 208.0 A 142.1 51.2 0 1 1 287.9 208.0 A 142.1 51.2 0 1 1 572.1 208.0"/>
-    <circle r="26.6" fill="#4b70dd" opacity=".12"/>
-    <circle r="11.1" fill="#4b70dd"/>
-    <circle r="11.1" fill="url(#shade)"/>
-    <ellipse rx="21.1" ry="6.1" fill="none" stroke="#4b70dd" stroke-opacity=".75" stroke-width="1.2" transform="rotate(-18)"/>
-    <text y="-18.1" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" fill="#eef4ff">Memento</text>
-    <text y="24.1" text-anchor="middle" font-family="Consolas, monospace" font-size="9" fill="#8fa6c8">TypeScript</text>
   </g>
   <g>
     <animateMotion dur="25.31s" begin="-11.51s" repeatCount="indefinite" path="M 619.3 208.0 A 189.3 68.1 0 1 1 240.7 208.0 A 189.3 68.1 0 1 1 619.3 208.0"/>
